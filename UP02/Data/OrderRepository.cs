@@ -1,6 +1,4 @@
-using Bike;
 using Bike.Data;
-using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.Entity;
@@ -8,7 +6,7 @@ using System.Linq;
 using VeloDrive.Models;
 using OrderDto = VeloDrive.Models.OrderItem;
 
-namespace VeloDrive.Data
+namespace UP02
 
 {
     public static class OrderRepository
@@ -95,7 +93,7 @@ namespace VeloDrive.Data
             // Добавляем новые позиции заказа.
             foreach (var line in grouped)
             {
-                Core.Context.OrderItem.Add(new Bike.OrderItem
+                Core.Context.OrderItem.Add(new OrderItem
                 {
                     CustomerOrderId = order.CustomerOrderId,
                     ProductId = products[line.Article].ProductId,

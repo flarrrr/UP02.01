@@ -1,15 +1,13 @@
-﻿
-using Bike;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
 using System.Linq;
 using System.Windows;
-using System.Windows.Controls;
 using VeloDrive.Data;
 using VeloDrive.Models;
 using VeloDrive.Services;
+using UP02;
 using OrderDto = VeloDrive.Models.OrderItem;
 using OrderLineDto = VeloDrive.Models.OrderLine;
 
